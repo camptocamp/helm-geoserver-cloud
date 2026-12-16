@@ -90,6 +90,19 @@ entries:
     version: 0.0.6
   geoservercloud:
   - apiVersion: v2
+    created: "2026-12-16T19:27:12.911794764Z"
+    dependencies:
+    - alias: geoserver
+      name: application
+      repository: https://camptocamp.github.io/helm-application/
+      version: 2.20.1
+    description: A Helm chart for Geoserver-cloud
+    digest: 124c4e092789d5c0c5946902ed823236ebf17ed60073451816bdbf3349cde88a
+    name: geoservercloud
+    urls:
+    - https://github.com/camptocamp/helm-geoserver-cloud/releases/download/3.0.5/geoservercloud-3.0.5.tgz
+    version: 3.0.5
+  - apiVersion: v2
     created: "2026-12-03T20:38:02.973292318Z"
     dependencies:
     - alias: geoserver
@@ -1701,4 +1714,4 @@ entries:
     urls:
     - https://github.com/camptocamp/helm-geoserver-cloud/releases/download/0.0.7/geoservercloud-0.0.7.tgz
     version: 0.0.7
-generated: "2026-12-03T20:38:02.973473262Z"
+generated: "2026-12-16T19:27:12.912012762Z"
